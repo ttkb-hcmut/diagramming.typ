@@ -1,3 +1,3 @@
 Typst stuff
 
-Documentation: eta $oo$
+Documentation: eta $\infty$

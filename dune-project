@@ -4,5 +4,5 @@
 
 (package
  (name diagramming)
- (sypnosis "diagramming")
+ (synopsis "diagramming")
  (depends (ocaml (>= 5.3.0))))

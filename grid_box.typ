@@ -1,4 +1,4 @@
-#import "@preview/cetz:0.5.3"
+#import "@preview/cetz:0.5.2"
 = sanity checking circle
 #cetz.canvas({
     import cetz.draw:*

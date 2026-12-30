@@ -21,5 +21,30 @@
 })
 
 #let box = diagram_box(pos:(2,2),span:(2,1), styling: (stroke:(paint:red),fill:pat))
-// #my_func
-#draw_diagram(my_func + my_other_func + box,padding:(0pt,4pt))
+
+#draw_diagram(my_func + my_other_func + box, padding:(0pt,4pt))
+
+#lorem(20)
+
+#[
+#set text(size: 0.9em)
+
+#let my_func = diagram_func(
+  pos: (0,0), 
+  name: $italic("RPython")\
+#v(-12pt)\
+italic("toolchain")$,
+  (name:$(italic("interp"))$, colspan:1)
+)
+
+#let my_other_func = diagram_func(
+  pos: (1,1), 
+  name: $italic("interp")^S_(R P)$,
+  (name: $italic("prog")_S$),
+  (name: $italic("in")$),
+  cell_styling: (fill:rgb("#999"),stroke:(paint:rgb("#222"))),
+)
+
+#draw_diagram(my_func + my_other_func, padding:(0pt,4pt))
+
+]

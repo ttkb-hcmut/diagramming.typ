@@ -1,7 +1,7 @@
 ; -*- neocaml-dune -*-
 ; vi: set ft=dune:
 (package
- (name diagramming) (entrypoint_module lib.typ)
+ (name diagramming) (entrypoint_module lib)
  (description "A collection of DSLs that model all things equational reasoning and diagramming.")
  (version 0.1.0)
  (authors ttkb-hcmut)

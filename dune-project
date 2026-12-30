@@ -5,4 +5,4 @@
 (package
  (name diagramming)
  (synopsis "diagramming")
- (depends (ocaml (>= 5.3.0))))
+ (depends reason (ocaml (>= 5.3.0))))

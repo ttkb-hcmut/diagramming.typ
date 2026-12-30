@@ -1,2 +1,30 @@
-(library
- (name test))
+(executable
+ (public_name dune_typst)
+ (name dune_typst)
+ (modules Dune_typst)
+ (libraries eio eio_main cmdliner sexplib containers toml)
+ (flags -open Containers.Fun)
+)
+
+(rule
+ (mode promote)
+ (target typst.toml)
+ (deps
+  (:dune (file dune-typst-universe))
+  (:typst-export %{project_root}/dune_typst.exe))
+ (action
+  (run %{typst-export} --print=toml %{dune} typst.toml)
+ )
+)
+
+; (rule
+;  (mode promote)
+;  (targets (dir dist))
+;  (deps (glob_files *.typ) (:dune (file dune-typst-universe))
+;        (:typst-export %{project_root}/src/dune_typst.exe))
+;  (action
+;   (progn (run mkdir dist) (concurrent
+;    (run %{typst-export} --print=toml %{dune} %{targets}/typst.toml)
+;    (bash "find . -name '*.typ' | xargs cp -t %{targets}")))
+;  ))
+
